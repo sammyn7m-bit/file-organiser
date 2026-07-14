@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+organiser_history.log
+.venv/
+venv/
+
